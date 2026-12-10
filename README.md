@@ -4,10 +4,10 @@ The wizard of randomness :mage_man:
 
 Generates a random string of desired length using chosen alphabet.
 
-[![FIXME](https://github.com/leplusorg/randalf/workflows/FIXME/badge.svg)](https://github.com/leplusorg/randalf/actions?query=workflow:"FIXME")
+[![Build](https://github.com/thomasleplus/randalf/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/thomasleplus/randalf/actions?query=workflow:"Build"+branch:main)
 [![PyPI Version](https://img.shields.io/pypi/v/randalf.svg)](https://pypi.python.org/pypi/randalf)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/randalf.svg)](https://pypi.python.org/pypi/randalf)
-[![Python Versions](https://img.shields.io/pypi/pyversions/csvkit.svg)](https://pypi.python.org/pypi/randalf)
+[![Python Versions](https://img.shields.io/pypi/pyversions/randalf.svg)](https://pypi.python.org/pypi/randalf)
 
 ## Requirements
 
